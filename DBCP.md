@@ -25,7 +25,8 @@ DB와 connection을 맺고 있는 객체를 관리하기 위한 커넥션 풀
 ### Commons DBCP 속성 설정
 Commons DBCP의 속성은 BasicDataSource Class를 통해 설정할 수 있다.
 BasicDataSource는 다양한 Datasource중에 apache Commons DBCP에서 제공하는 라이브러리다.
-(DataSource중 SimpleDriverDataSource는 dbcp를 지원하지 않는 jdbc 이다.)
+
+(DataSource중 SimpleDriverDataSource는 connection pool을 지원하지 않는 jdbc 이다.)
 
 BasicDataSource 의 속성을 몇가지 살펴보면,
 
