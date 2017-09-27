@@ -28,6 +28,7 @@ BasicDataSource는 다양한 Datasource중에 apache Commons DBCP에서 제공�
 (DataSource중 SimpleDriverDataSource는 dbcp를 지원하지 않는 jdbc 이다.)
 
 BasicDataSource 의 속성을 몇가지 살펴보면,
+
 -InitialSize : BasicDataSource 클래스 생성 후 최초로 getConnection() 메서드 호출시 커넥션 풀에 채워넣을 커넥션 갯수
 
 -maxTotal : 동시에 사용할 수 있는 최대 커넥션 개수(Commons DBCP 1.x => maxActive) (default: 8)
