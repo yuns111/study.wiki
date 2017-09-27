@@ -14,3 +14,6 @@ DB와 연결하기 위한 자바 인터페이스
 
 ## DBCP(Data Base Connection Pool)
 DB와 connection을 맺고 있는 객체를 관리하기 위한 커넥션 풀
+
+커넥션의 저장 구조
+![](http://d2.naver.com/content/images/2015/10/helloworld-201508-CommonsDBCP-------1.png)
