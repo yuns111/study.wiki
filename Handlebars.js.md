@@ -11,6 +11,7 @@
 ex) <script src="/js/handlebars.js"></script>
 
 그 다음 반복적으로 덧붙여야 하거나 생성해야 할 태그들의 템플릿을 만들어준다.
+
 ex) 
 `<script id="template" type="text/x-handlebars-template">
 
